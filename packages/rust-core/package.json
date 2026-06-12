@@ -1,0 +1,24 @@
+{
+  "name": "@rscli/core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "napi": {
+    "binaryName": "rust-core",
+    "target": []
+  },
+  "scripts": {
+    "build": "napi build --esm --platform --release",
+    "build:debug": "napi build --esm --platform",
+    "test": "cargo test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "@napi-rs/cli": "^3.0.0"
+  }
+}

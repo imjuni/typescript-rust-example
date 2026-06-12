@@ -1,0 +1,7 @@
+[workspace]
+members = ["packages/rust-core"]
+resolver = "3"
+
+[profile.release]
+lto = true
+strip = "symbols"
